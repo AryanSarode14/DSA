@@ -1,0 +1,23 @@
+# Eclipse & workspace
+.metadata/
+.settings/
+bin/
+tmp/
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+target/
+
+# IDE
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
